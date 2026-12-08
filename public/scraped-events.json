@@ -1,43 +1,12 @@
 [
   {
-    "id": "src-5-332e5dafc5",
-    "title": "Kendinle Barışmanın Yolu: Kendini Affetmek",
-    "category": "kultur",
-    "categoryName": "Akademik Etkinlik",
-    "categoryIcon": "🎓",
-    "town": "Ürgüp",
-    "locationName": "Mustafapaşa Yerleşkesi",
-    "coordinates": [
-      38.612,
-      34.928
-    ],
-    "date": "2026-12-07",
-    "time": "",
-    "price": 0,
-    "isFree": true,
-    "priceLabel": "Ücretsiz",
-    "ticketUrl": null,
-    "organizer": "Kapadokya Üniversitesi (KUN) Kültür Merkezi",
-    "organizerContact": "",
-    "image": "/images/concert.jpg",
-    "description": "",
-    "highlights": [],
-    "sourceName": "Kapadokya Üniversitesi (KUN) Kültür Merkezi",
-    "sourceUrl": "https://kapadokya.edu.tr/etkinlikler/kendinle-barismanin-yolu-kendini-affetmek",
-    "verificationStatus": "Kaynak Sitesinden Otomatik Doğrulandı",
-    "verificationBadge": "🟢 Otomatik Doğrulanmış (Resmi Kaynak)",
-    "isPopular": false,
-    "isToday": true,
-    "isWeekend": false
-  },
-  {
     "id": "src-5-177557ddda",
     "title": "Hastane Temelli Çocuk Gelişimi Hizmetleri: Mesleki Uygulamalar ve Saha Deneyimleri",
     "category": "kultur",
     "categoryName": "Akademik Etkinlik",
     "categoryIcon": "🎓",
     "town": "Nevşehir Merkez",
-    "locationName": "Fabrika Yerleşkesi",
+    "locationName": "Çevrim İçi",
     "coordinates": [
       38.6285,
       34.718
@@ -58,7 +27,7 @@
     "verificationStatus": "Kaynak Sitesinden Otomatik Doğrulandı",
     "verificationBadge": "🟢 Otomatik Doğrulanmış (Resmi Kaynak)",
     "isPopular": false,
-    "isToday": false,
+    "isToday": true,
     "isWeekend": false
   },
   {
@@ -89,7 +58,7 @@
     "verificationStatus": "Kaynak Sitesinden Otomatik Doğrulandı",
     "verificationBadge": "🟢 Otomatik Doğrulanmış (Resmi Kaynak)",
     "isPopular": false,
-    "isToday": false,
+    "isToday": true,
     "isWeekend": false
   },
   {
@@ -744,6 +713,37 @@
     "isWeekend": false
   },
   {
+    "id": "src-5-fa48ee61fc",
+    "title": "Masa Tenisi Turnuvası - İstanbul",
+    "category": "kultur",
+    "categoryName": "Akademik Etkinlik",
+    "categoryIcon": "🎓",
+    "town": "Nevşehir Merkez",
+    "locationName": "İstanbul Yerleşkesi",
+    "coordinates": [
+      38.6285,
+      34.718
+    ],
+    "date": "2026-12-15",
+    "time": "",
+    "price": 0,
+    "isFree": true,
+    "priceLabel": "Ücretsiz",
+    "ticketUrl": null,
+    "organizer": "Kapadokya Üniversitesi (KUN) Kültür Merkezi",
+    "organizerContact": "",
+    "image": "/images/concert.jpg",
+    "description": "",
+    "highlights": [],
+    "sourceName": "Kapadokya Üniversitesi (KUN) Kültür Merkezi",
+    "sourceUrl": "https://kapadokya.edu.tr/etkinlikler/masa-tenisi-turnuvasi-istanbul",
+    "verificationStatus": "Kaynak Sitesinden Otomatik Doğrulandı",
+    "verificationBadge": "🟢 Otomatik Doğrulanmış (Resmi Kaynak)",
+    "isPopular": false,
+    "isToday": false,
+    "isWeekend": false
+  },
+  {
     "id": "src-6-9b34c5afb4",
     "title": "“Yedi Kocalı Hürmüz” Tiyatro Oyunu",
     "category": "kultur",
@@ -803,37 +803,6 @@
     "verificationBadge": "🟢 Otomatik Doğrulanmış (Resmi Kaynak)",
     "isPopular": false,
     "isToday": false,
-    "isWeekend": false
-  },
-  {
-    "id": "src-6-0fd2a1031d",
-    "title": "“Ayakta Durmak İstiyorum\" Tiyatro Oyunu",
-    "category": "kultur",
-    "categoryName": "Akademik Etkinlik",
-    "categoryIcon": "🎓",
-    "town": "Nevşehir Merkez",
-    "locationName": "Kültür ve Kongre Merkezi Damat İbrahim Paşa Salonu",
-    "coordinates": [
-      38.6285,
-      34.718
-    ],
-    "date": "2026-12-07",
-    "time": "19:00",
-    "price": 0,
-    "isFree": true,
-    "priceLabel": "Ücretsiz",
-    "ticketUrl": null,
-    "organizer": "Nevşehir Hacı Bektaş Veli Üniversitesi (NEVÜ)",
-    "organizerContact": "",
-    "image": "/images/concert.jpg",
-    "description": "",
-    "highlights": [],
-    "sourceName": "Nevşehir Hacı Bektaş Veli Üniversitesi (NEVÜ)",
-    "sourceUrl": "https://www.nevsehir.edu.tr/tr/59987",
-    "verificationStatus": "Kaynak Sitesinden Otomatik Doğrulandı",
-    "verificationBadge": "🟢 Otomatik Doğrulanmış (Resmi Kaynak)",
-    "isPopular": false,
-    "isToday": true,
     "isWeekend": false
   }
 ]
