@@ -1,18 +1,19 @@
 {
-  "lastRunAt": "2026-12-11T08:56:27.947556+00:00",
-  "totalEvents": 26,
+  "lastRunAt": "2026-12-12T05:14:17.574748+00:00",
+  "totalEvents": 0,
   "sources": [
     {
       "id": "src-5",
       "name": "Kapadokya Üniversitesi (KUN) Kültür Merkezi",
-      "status": "ok",
-      "itemsCount": 24
+      "status": "error",
+      "itemsCount": 0,
+      "error": "HTTPSConnectionPool(host='kapadokya.edu.tr', port=443): Max retries exceeded with url: /etkinlikler (Caused by ConnectTimeoutError(<HTTPSConnection(host='kapadokya.edu.tr', port=443) at 0x79300b4fd310>, 'Connection to kapadokya.edu.tr timed out. (connect timeout=20)'))"
     },
     {
       "id": "src-6",
       "name": "Nevşehir Hacı Bektaş Veli Üniversitesi (NEVÜ)",
       "status": "ok",
-      "itemsCount": 2
+      "itemsCount": 0
     },
     {
       "id": "src-15",
