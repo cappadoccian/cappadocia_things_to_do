@@ -1,6 +1,6 @@
 {
-  "lastRunAt": "2026-12-14T03:22:28.301845+00:00",
-  "totalEvents": 24,
+  "lastRunAt": "2026-12-15T00:43:11.678907+00:00",
+  "totalEvents": 26,
   "sources": [
     {
       "id": "src-5",
@@ -12,7 +12,7 @@
       "id": "src-6",
       "name": "Nevşehir Hacı Bektaş Veli Üniversitesi (NEVÜ)",
       "status": "ok",
-      "itemsCount": 0
+      "itemsCount": 2
     },
     {
       "id": "src-15",
