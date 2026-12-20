@@ -1,6 +1,6 @@
 {
-  "lastRunAt": "2026-12-20T11:42:24.777967+00:00",
-  "totalEvents": 24,
+  "lastRunAt": "2026-12-20T16:54:38.797952+00:00",
+  "totalEvents": 25,
   "sources": [
     {
       "id": "src-5",
@@ -11,9 +11,8 @@
     {
       "id": "src-6",
       "name": "Nevşehir Hacı Bektaş Veli Üniversitesi (NEVÜ)",
-      "status": "error",
-      "itemsCount": 0,
-      "error": "HTTPSConnectionPool(host='www.nevsehir.edu.tr', port=443): Max retries exceeded with url: /tr/ogrenci/etkinlik (Caused by NameResolutionError(\"HTTPSConnection(host='www.nevsehir.edu.tr', port=443): Failed to resolve 'www.nevsehir.edu.tr' ([Errno -3] Temporary failure in name resolution)\"))"
+      "status": "ok",
+      "itemsCount": 1
     },
     {
       "id": "src-15",
