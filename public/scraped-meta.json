@@ -1,5 +1,5 @@
 {
-  "lastRunAt": "2026-12-25T22:31:15.892868+00:00",
+  "lastRunAt": "2026-12-26T04:47:53.128366+00:00",
   "totalEvents": 10,
   "sources": [
     {
@@ -23,9 +23,8 @@
     {
       "id": "src-16",
       "name": "Göreme Belediyesi",
-      "status": "error",
-      "itemsCount": 0,
-      "error": "HTTPSConnectionPool(host='www.goreme.bel.tr', port=443): Max retries exceeded with url: /tr (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.goreme.bel.tr', port=443) at 0x7f38a3171160>, 'Connection to www.goreme.bel.tr timed out. (connect timeout=20)'))"
+      "status": "ok",
+      "itemsCount": 0
     },
     {
       "id": "src-17",
