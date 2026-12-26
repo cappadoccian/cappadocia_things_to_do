@@ -1,12 +1,12 @@
 {
-  "lastRunAt": "2026-12-26T04:47:53.128366+00:00",
-  "totalEvents": 10,
+  "lastRunAt": "2026-12-26T12:31:33.354301+00:00",
+  "totalEvents": 8,
   "sources": [
     {
       "id": "src-5",
       "name": "Kapadokya Üniversitesi (KUN) Kültür Merkezi",
       "status": "ok",
-      "itemsCount": 10
+      "itemsCount": 8
     },
     {
       "id": "src-6",
